@@ -33,7 +33,7 @@
     <!-- Main Content -->
     <main class="flex-grow">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            
+
             <!-- Summary Card -->
             <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 sm:p-8 mb-10">
                 <h2 class="text-2xl font-bold text-gray-900 mb-4">Privacy Summary</h2>
@@ -58,7 +58,7 @@
 
             <!-- Text Content -->
             <div class="prose prose-gray max-w-none space-y-8">
-                
+
                 <section>
                     <h3 class="text-xl font-bold text-gray-900 mb-2">1. Overview</h3>
                     <p class="text-gray-600 leading-relaxed">
@@ -98,13 +98,13 @@
                     <p class="text-gray-600 leading-relaxed">
                         The App incorporates open-source software and pre-trained models to function. We gratefully acknowledge the following components:
                     </p>
-                    
+
                     <div class="mt-4 space-y-4">
                         <div class="border border-gray-200 rounded-lg p-4">
                             <h4 class="font-semibold text-gray-900">Parakeet TDT 0.6b v3</h4>
                             <p class="text-sm text-gray-600 mt-1">Model by NVIDIA</p>
                             <p class="text-xs text-gray-500 mt-2">
-                                Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="underline hover:text-emerald-600">CC-BY-4.0</a>. 
+                                Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="underline hover:text-emerald-600">CC-BY-4.0</a>.
                                 <br>Source: <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3" target="_blank" class="underline hover:text-emerald-600">Hugging Face</a>
                             </p>
                         </div>
@@ -139,9 +139,9 @@
                 </section>
 
             </div>
-            
+
             <div class="border-t border-gray-200 mt-12 pt-8 text-center">
-                <p class="text-sm text-gray-400">Last updated: <span id="date"></span></p>
+                <p class="text-sm text-gray-400">Last updated: November 22, 2025</p>
             </div>
         </div>
     </main>
@@ -154,15 +154,10 @@
     </footer>
 
     <script>
-        // Auto-update date scripts
-        const dateElement = document.getElementById('date');
+        // Auto-update year only
         const yearElement = document.getElementById('year');
         const now = new Date();
-        
-        // Set to current date for "Last updated"
-        const options = { year: 'numeric', month: 'long', day: 'numeric' };
-        dateElement.textContent = now.toLocaleDateString('en-US', options);
-        
+
         // Set current year for footer
         yearElement.textContent = now.getFullYear();
     </script>
