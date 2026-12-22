@@ -69,12 +69,16 @@
                 <section>
                     <h3 class="text-xl font-bold text-gray-900 mb-2">2. Data Processing & Collection</h3>
                     <p class="text-gray-600 leading-relaxed">
-                        The App does not collect, store, transmit, or share any personal data, voice recordings, or transcriptions.
+                        The App does not collect, transmit, or share any personal data, voice recordings, or transcriptions. Everything stays on your device.
                     </p>
                     <ul class="list-disc pl-5 mt-3 space-y-2 text-gray-600">
                         <li><strong>Local Processing:</strong> All voice input is processed exclusively on your device using local machine learning models.</li>
                         <li><strong>No External Transmission:</strong> No data is sent to any external server, cloud service, or third party.</li>
-                        <li><strong>Volatile Memory Usage:</strong> Audio data and intermediate processing results exist only in the device's Random Access Memory (RAM) during the transcription process and are discarded immediately thereafter.</li>
+                        <li><strong>Microphone:</strong> The App listens only while you dictate. The recording exists only in the device's working memory (RAM) until it has been turned into text. It is never stored.</li>
+                        <li><strong>Sound of Other Apps:</strong> Live subtitles use the sound that your device plays while they are switched on. Android asks for your permission each time. The sound is turned into text on the device and is not stored. The screen is not captured.</li>
+                        <li><strong>Text:</strong> The recognized text goes to the app or text field that you are using. If that is not possible, it is kept inside the App and offered to you until you insert, copy or dismiss it. If a keyboard opened the voice panel, or an app that does not wait for an answer, the text is also copied to the clipboard.</li>
+                        <li><strong>Audio and Video Files:</strong> Files that you open are only read. Their text is stored inside the App until you discard it or open another file.</li>
+                        <li><strong>Speech Models:</strong> Links to models open in your browser. The website you visit there has its own privacy policy.</li>
                     </ul>
                 </section>
 
@@ -89,7 +93,7 @@
                         </p>
                     </div>
                     <p class="text-gray-600 leading-relaxed mt-4">
-                        The App requires the <code>RECORD_AUDIO</code> permission solely to capture voice input for local transcription. This permission is not used for any other purpose.
+                        The App requires the <code>RECORD_AUDIO</code> permission solely to turn your voice, and the sound of other apps while live subtitles are switched on, into text on the device. This permission is not used for any other purpose.
                     </p>
                 </section>
 
@@ -101,20 +105,20 @@
 
                     <div class="mt-4 space-y-4">
                         <div class="border border-gray-200 rounded-lg p-4">
-                            <h4 class="font-semibold text-gray-900">Parakeet TDT 0.6b v3</h4>
-                            <p class="text-sm text-gray-600 mt-1">Model by NVIDIA</p>
+                            <h4 class="font-semibold text-gray-900">Parakeet Ultra</h4>
+                            <p class="text-sm text-gray-600 mt-1">Speech model by Moondream</p>
                             <p class="text-xs text-gray-500 mt-2">
                                 Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="underline hover:text-emerald-600">CC-BY-4.0</a>.
-                                <br>Source: <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3" target="_blank" class="underline hover:text-emerald-600">Hugging Face</a>
+                                <br>Source: <a href="https://huggingface.co/moondream/parakeet-ultra" target="_blank" class="underline hover:text-emerald-600">Hugging Face</a>
                             </p>
                         </div>
 
                         <div class="border border-gray-200 rounded-lg p-4">
-                            <h4 class="font-semibold text-gray-900">transcribe-rs</h4>
-                            <p class="text-sm text-gray-600 mt-1">Library for Rust-based transcription</p>
+                            <h4 class="font-semibold text-gray-900">transcribe.cpp</h4>
+                            <p class="text-sm text-gray-600 mt-1">Library for on-device speech recognition</p>
                             <p class="text-xs text-gray-500 mt-2">
                                 Licensed under the MIT License.
-                                <br>Source: <a href="https://github.com/cjpais/transcribe-rs" target="_blank" class="underline hover:text-emerald-600">GitHub</a>
+                                <br>Source: <a href="https://github.com/handy-computer/transcribe.cpp" target="_blank" class="underline hover:text-emerald-600">GitHub</a>
                             </p>
                         </div>
                     </div>
@@ -141,7 +145,7 @@
             </div>
 
             <div class="border-t border-gray-200 mt-12 pt-8 text-center">
-                <p class="text-sm text-gray-400">Last updated: November 22, 2025</p>
+                <p class="text-sm text-gray-400">Last updated: December 22, 2026</p>
             </div>
         </div>
     </main>
